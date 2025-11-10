@@ -1,0 +1,331 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: white;
+  color: #333;
+  line-height: 1.6;
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;;
+}
+.contenedor-principal {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.contenedor-principal > main {
+  flex: 1;
+}
+/* Encabezado y navegación */
+header {
+  color: rgb(6, 214, 148);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  font-size: large;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar a {
+  color: rgb(6, 214, 148);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.activo {
+  color: #00070a;
+}
+
+/* Secciones */
+.portada {
+  height: 100vh;
+  overflow: hidden;
+  width: 100vw;
+}
+
+.carrusel {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  transform: scale(1);
+}
+
+.slide.activo {
+  opacity: 1;
+  animation: zoomOut 2s ease-in-out;
+  z-index: 1;
+}
+
+.contenido-portada {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: rgb(255, 255, 255);
+  padding: 2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: larger;
+}
+
+section {
+  padding: 3rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #1e2a38;
+}
+
+section p,
+section ul,
+section blockquote {
+  margin-bottom: 1rem;
+}
+
+@keyframes zoomOut {
+  0% {
+    transform: scale(1.1);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+
+
+/* Noticias */
+#contenedor-noticias div {
+  background-color: white;
+  border-left: 4px solid #00c2ff;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+
+#contenedor-noticias div:hover {
+  transform: scale(1.02);
+}
+
+/* Footer */
+footer {
+  background-color: #1e2a38;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+footer a {
+  color: #00c2ff;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.grid-galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.grid-galeria img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.grid-galeria img:hover {
+  transform: scale(1.05);
+}
+
+
+/* Sección de presupuesto */
+#presupuesto {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Títulos */
+#presupuesto h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #1e2a38;
+}
+
+/* Fieldsets */
+form fieldset {
+  border: none;
+  margin-bottom: 2rem;
+  padding: 1rem 0;
+}
+
+form legend {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: rgb(6, 214, 148);
+}
+
+/* Etiquetas y campos */
+form label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="number"],
+form select {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-top: 0.3rem;
+  transition: border-color 0.3s;
+}
+
+form input:focus,
+form select:focus {
+  border-color: #00c2ff;
+  outline: none;
+}
+
+/* Checkbox extras */
+.extra {
+  margin-right: 0.5rem;
+}
+
+form p#total {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 1rem;
+  color: #1e2a38;
+}
+
+/* Botones */
+form button {
+  padding: 0.8rem 1.5rem;
+  margin-right: 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #00c2ff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+form button:hover {
+  background-color: #0090cc;
+}
+
+form button[type="reset"] {
+  background-color: #ccc;
+  color: #333;
+}
+
+form button[type="reset"]:hover {
+  background-color: #999;
+}
+
+.map-wrapper {
+  width: 100%;
+  max-width: 1200px; /* ajusta según el ancho de tu contenido */
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+#mapa {
+  width: 100%;
+  height: auto;
+  margin-top: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  aspect-ratio: 16 / 9;
+  max-height: 80vh;
+  min-height: 300px;
+  overflow: hidden;
+}
+
+#mostrarRuta {
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  background-color: #00c2ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#iniciarRuta {
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  background-color: #00c2ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.datos-contacto {
+  background-color: #f0f8ff;
+  padding: 1rem;
+  border-left: 4px solid #00c2ff;
+  margin-bottom: 2rem;
+  border-radius: 6px;
+}

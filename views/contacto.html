@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="icon" href="../favicon-v2.ico" type="image/png">
+
+</head>
+<body>
+ <div class="contenedor-principal">
+   <header>
+    <div class="logo">TECH CLASS</div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../views/galeria.html">Galería</a></li>
+        <li><a href="../views/presupuesto.html">Presupuesto</a></li>
+        <li><a href="#" class="activo">Contacto</a></li>
+      </ul>
+    </nav>
+   </header>
+
+   <main class="contacto">
+     <h1>Contacto</h1>
+     <p>¿Tienes dudas o quieres saber más? Aquí tienes nuestros datos:</p>
+
+     <div class="datos-contacto">
+       <p><strong>Dirección:</strong> Calle ANCHA N 17, Chiclana</p>
+       <p><strong>Teléfono:</strong> +34 612345678</p>
+       <p><strong>Email:</strong> contacto@misitiotech.es</p>
+     </div>
+    <div class="map-wrapper">
+     <div id="mapa"></div>
+     <div id="iniciarRuta">Iniciar Ruta</div>
+
+    </div>
+    </main>
+
+    <footer>
+        <div class="redes">
+            <a href="https://www.facebook.com" target="_blank">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.pXiAKMvAipj3bFTJHFHqhAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Facebook" width="30" height="30">
+            </a>
+            <a href="https://www.twitter.com" target="_blank">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.7PF_T5X3rVne0gCLjwpoYQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Twitter" width="30" height="30">
+            </a>
+            <a href="https://www.instagram.com" target="_blank">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.nCmb7tgt3ol5ICEHVcTbEwHaHk?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Instagram" width="30" height="30">
+            </a>
+        </div>
+        <p>© 2025 TECH CLASS. Todos los derechos reservados.C/ANCHA N 17, Chiclana de la frontera</p>
+        <p><a href="#">Aviso legal</a></p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="../js/mapa.js"></script>
+    <script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.min.js"></script>
+
+ </div>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Presupuesto</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="icon" href="../favicon-v2.ico" type="image/png" alt="logo">
+</head>
+<body>
+  <div class="contenedor-principal">
+    <header>
+      <div class="logo">TECH CLASS</div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../views/galeria.html">Galería</a></li>
+          <li><a href="#" class="activo">Presupuesto</a></li>
+          <li><a href="../views/contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="presupuesto">
+        <h2>Solicita tu presupuesto</h2>
+        <form id="formulario-presupuesto">
+          <!-- Datos de contacto -->
+          <fieldset>
+            <legend>Datos de contacto</legend>
+            <label>Nombre: <input type="text" id="nombre" maxlength="15" required></label>
+            <label>Apellidos: <input type="text" id="apellidos" maxlength="40" required></label>
+            <label>Teléfono: <input type="text" id="telefono" maxlength="9" required></label>
+            <label>Email: <input type="email" id="email" required></label>
+          </fieldset>
+
+          <!-- Opciones de presupuesto -->
+          <fieldset>
+            <legend>Opciones</legend>
+            <label>Producto:
+              <select id="producto">
+                <option value="0">-- Selecciona --</option>
+                <option value="100">Sitio web básico - 100€</option>
+                <option value="200">Tienda online - 200€</option>
+                <option value="300">Web corporativa - 300€</option>
+              </select>
+            </label>
+
+            <label>Plazo (meses): <input type="number" id="plazo" min="1" max="12" value="1"></label>
+
+            <label>Extras:</label>
+            <label><input type="checkbox" class="extra" value="50"> SEO avanzado (+50€)</label>
+            <label><input type="checkbox" class="extra" value="30"> Hosting incluido (+30€)</label>
+            <label><input type="checkbox" class="extra" value="20"> Soporte técnico (+20€)</label>
+
+            <p>Presupuesto total: <span id="total">0€</span></p>
+          </fieldset>
+
+          <!-- Condiciones -->
+          <label><input type="checkbox" id="condiciones"> Acepto las condiciones</label>
+          <button type="submit">Enviar</button>
+          <button type="reset">Resetear</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+    <div class="redes">
+      <a href="https://www.facebook.com" target="_blank">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.pXiAKMvAipj3bFTJHFHqhAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Facebook" width="30" height="30">
+      </a>
+      <a href="https://www.twitter.com" target="_blank">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.7PF_T5X3rVne0gCLjwpoYQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Twitter" width="30" height="30">
+      </a>
+      <a href="https://www.instagram.com" target="_blank">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.nCmb7tgt3ol5ICEHVcTbEwHaHk?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Instagram" width="30" height="30">
+      </a>
+    </div>
+    <p>© 2025 TECH CLASS. Todos los derechos reservados.C/ANCHA N 17, Chiclana de la frontera</p>
+    <p><a href="#">Aviso legal</a></p>
+  </footer>
+  </div>
+
+  <script src="../js/presupuesto.js"></script>
+</body>
+</html>

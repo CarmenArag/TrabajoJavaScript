@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECH CLASS</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" href="favicon-v2.ico" type="image/png">
+</head>
+<body>
+
+  <!--  Encabezado y navegación -->
+  <header>
+    <div class="logo">TECH CLASS</div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="#" class="activo">Inicio</a></li>
+        <li><a href="views/galeria.html">Galería</a></li>
+        <li><a href="views/presupuesto.html">Presupuesto</a></li>
+        <li><a href="views/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!--  Sección 1: Presentación -->
+<section class="portada">
+  <div class="carrusel">
+    <img src="./images/slide1.jpg" class="slide activo" alt="Imagen 1">
+    <img src="./images/slide2.jpg" class="slide" alt="Imagen 2">
+    <img src="./images/slide3.jpg" class="slide" alt="Imagen 3">
+  </div>
+  <div class="contenido-portada">
+    <h1>Bienvenida a Tech class</h1>
+    <p>Diseños modernos, soluciones digitales y atención personalizada</p>
+    <a href="./views/galeria.html" class="boton-portada">Ver galería</a>
+  </div>
+</section>
+
+ <div class="contenedor-principal">
+
+  <!--  Sección 2: Servicios -->
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <ul>
+      <li>Diseño web personalizado</li>
+      <li>Optimización SEO</li>
+      <li>Integración de APIs</li>
+    </ul>
+  </section>
+
+  <!--  Sección 3: Testimonios -->
+  <section id="testimonios">
+    <h2>Opiniones de nuestros clientes</h2>
+    <blockquote>“Excelente atención y resultados rápidos.”</blockquote>
+    <blockquote>“Mi sitio web quedó justo como lo imaginaba.”</blockquote>
+  </section>
+
+  <!--  Sección 4: Noticias desde JSON -->
+  <section id="noticias">
+    <h2>Últimas noticias</h2>
+    <div id="contenedor-noticias"></div>
+  </section>
+
+  <!--  Footer -->
+  <footer>
+    <div class="redes">
+      <a href="https://www.facebook.com" target="_blank">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.pXiAKMvAipj3bFTJHFHqhAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Facebook" width="30" height="30">
+      </a>
+      <a href="https://www.twitter.com" target="_blank">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.7PF_T5X3rVne0gCLjwpoYQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Twitter" width="30" height="30">
+      </a>
+      <a href="https://www.instagram.com" target="_blank">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.nCmb7tgt3ol5ICEHVcTbEwHaHk?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Instagram" width="30" height="30">
+      </a>
+    </div>
+    <p>© 2025 TECH CLASS. Todos los derechos reservados.C/ANCHA N 17, Chiclana de la frontera</p>
+    <p><a href="#">Aviso legal</a></p>
+  </footer>
+
+  <!--  Script para cargar noticias -->
+  <script src=js/script.js></script>
+  <script src="js/carrusel.js"></script>
+ </div>
+</body>
+</html>
